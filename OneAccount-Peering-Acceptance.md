@@ -11,7 +11,7 @@ Two operations must be made in order to successfully update the peering
 
 1. VPC Acceptance
    1. Login into appropriate AWS account (PPE/PROD)
-   1. Choose `Europe Ireland` region ![alt text][logo]
+   1. Choose `Europe Ireland` region [[logo]]
 
 
 
