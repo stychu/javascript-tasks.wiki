@@ -16,4 +16,4 @@ Two operations must be made in order to successfully update the peering
 
 
 
-[logo]: /images/peering-acceptance-region.png "Logo Title Text 2"
+[logo]: [[/images/peering-acceptance-region.png|ALT TEXT]] "Logo Title Text 2"
